@@ -43,7 +43,7 @@ const [loading, setLoading] = useState(false);
       alert("registration success");
     })
     .catch(error=>{
-      alert('There was an error',error);
+      alert('There was an error',error)
       })
       .finally(()=>{
         setLoading(false);
