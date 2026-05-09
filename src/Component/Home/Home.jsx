@@ -35,7 +35,6 @@ const [loading, setLoading] = useState(false);
 
   
 
-
    function register(values){
     setLoading(true);
     axios.post('https://proxstream.online/public/register', values)
